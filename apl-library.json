@@ -1,0 +1,20 @@
+{
+  "name": "immutabledict",
+  "package": "immutabledict",
+  "version": "1.0.0",
+  "title": "مكتبة immutabledict للغة APL",
+  "description": "مكتبة immutabledict للغة APL. كلمات عربية للغة APL تلف حزمة immutabledict.",
+  "entry": "immutabledict_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "immutabledict"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "immutabledict"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-immutabledict"
+}
